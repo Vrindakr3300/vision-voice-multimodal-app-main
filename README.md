@@ -55,37 +55,6 @@ ModelManager (app/backend/utils/model_manager.py)
 
 See [`app/backend/utils/kokoro_voices.py`](app/backend/utils/kokoro_voices.py) for the full list.
 
-## 🛠️ Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/EvanGks/vision-voice-multimodal-app.git
-   cd multimodal-ai
-   ```
-
-2. **Create and activate a virtual environment:**
-   ```bash
-   python -m venv .venv
-   .venv\Scripts\activate  # On Windows
-   source .venv/bin/activate  # On macOS/Linux
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Configure environment variables:**
-   - Copy `.env.example` to `.env` and fill in your Google API key and Flask secret.
-   - **All configuration variables (API keys, model names, upload folders, etc.) are loaded exclusively from the `.env` file in the root directory.**
-   - The application does **not** read configuration from system environment variables—**all configuration must be set in `.env`**.
-   - All model assets will be auto-downloaded.
-
-5. **Run the application:**
-   ```bash
-   python main.py
-   ```
-   - Access the UI at [http://localhost:7860](http://localhost:7860)
 
 ## 🗂️ Project Structure
 
@@ -143,13 +112,6 @@ pytest
 - **All configuration is centralized in `.env` for easy reproducibility and sharing.**
 - Modular, testable codebase for rapid prototyping.
 
-## ✨ Why This Project Stands Out
-
-- **End-to-end AI workflow**: From voice to vision to speech, all in one app.
-- **Production best practices**: Security, error handling, accessibility, and testing.
-- **Portfolio-ready**: Demonstrates full-stack AI, modern Python, and real-world deployment skills.
-- **Comprehensive documentation and code comments** for maintainability.
-- **Automated asset management** for seamless setup.
 
 ## 🚀 Future Enhancements
 
@@ -163,25 +125,5 @@ pytest
 - Add progress indicators and better feedback for long-running operations.
 - Expand accessibility features (e.g., high-contrast mode, localization).
 
-## 📄 License
-
-This project is licensed under the MIT License (c) 2025 Evan GKS. See the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- [OpenAI Whisper](https://huggingface.co/openai/whisper-tiny)
-- [Google Gemini](https://ai.google.dev/)
-- [Kokoro TTS](https://github.com/hexgrad/Kokoro)
-- [Gradio](https://gradio.app/)
-- [Flask](https://flask.palletsprojects.com/)
-
-## 📬 Contact
-For questions or feedback, please reach out via:
-
-- **GitHub:** [EvanGks](https://github.com/EvanGks)
-- **X (Twitter):** [@Evan6471133782](https://x.com/Evan6471133782)
-- **LinkedIn:** [Evangelos Gakias](https://www.linkedin.com/in/evangelos-gakias-346a9072)
-- **Kaggle:** [evangelosgakias](https://www.kaggle.com/evangelosgakias)
-- **Email:** [evangks88@gmail.com](mailto:evangks88@gmail.com)
 
 ---
