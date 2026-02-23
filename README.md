@@ -71,7 +71,6 @@ Multimodal_AI/
 ├── tests/                      # Test suite (API, UI, models)
 ├── .env, .env.example          # Environment variables
 ├── .gitignore                  # Git ignore file
-├── LICENSE                     # MIT License
 ├── main.py                     # Application entry point
 ├── README.md                   # Project documentation
 ├── requirements.txt            # Python dependencies
