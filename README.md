@@ -4,7 +4,7 @@ A full-stack, production-grade multimodal AI assistant that enables users to int
 
 ## 🚀 Features
 
-- **Image Upload & Analysis**: Ask questions about any image using your voice.
+- **Image Upload & Analysis**: Ask questions about any image using your own voice.
 - **Voice Input & Transcription**: Record queries, transcribed in real-time with OpenAI Whisper.
 - **Advanced Multimodal Reasoning**: Google Gemini 2.5 Flash analyzes images and queries for detailed, factual answers.
 - **Multilingual Voice Output**: Hear responses in your chosen language, accent, and gender using Kokoro TTS.
